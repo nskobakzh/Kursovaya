@@ -1,0 +1,30 @@
+[
+  {
+    "userName": "Николай",
+    "subject": "Информатика",
+    "score": 4,
+    "total": 5,
+    "date": "2025-11-10 23:19:08"
+  },
+  {
+    "userName": "Alan",
+    "subject": "Математика",
+    "score": 5,
+    "total": 5,
+    "date": "2025-11-10 23:22:16"
+  },
+  {
+    "userName": "Alan",
+    "subject": "Информатика",
+    "score": 3,
+    "total": 5,
+    "date": "2025-11-10 23:28:39"
+  },
+  {
+    "userName": "Test",
+    "subject": "Математика",
+    "score": 5,
+    "total": 5,
+    "date": "2025-11-11 00:14:19"
+  }
+]

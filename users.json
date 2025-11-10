@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Administrator",
+    "login": "admin",
+    "password": "123",
+    "isAdmin": true
+  },
+  {
+    "name": "Николай",
+    "login": "Nik",
+    "password": "123",
+    "isAdmin": false
+  },
+  {
+    "name": "Alan",
+    "login": "balon",
+    "password": "123",
+    "isAdmin": false
+  },
+  {
+    "name": "Test",
+    "login": "zxc",
+    "password": "zxc",
+    "isAdmin": false
+  }
+]
